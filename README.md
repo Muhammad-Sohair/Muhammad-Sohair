@@ -1,7 +1,7 @@
 <!-- ╔══════════════════════════════════════════════════════════╗ -->
 <!-- ║  Auto-generated README — do not edit manually.         ║ -->
 <!-- ║  Source: templates/README.template.md                   ║ -->
-<!-- ║  Last updated: 2026-12-27 03:44 UTC                        ║ -->
+<!-- ║  Last updated: 2026-12-28 04:08 UTC                        ║ -->
 <!-- ╚══════════════════════════════════════════════════════════╝ -->
 
 <div align="center">
@@ -20,8 +20,8 @@
 <br/>
 
 ```
- 241 contributions this year
- 24 active days  ·  best week: 152
+ 186 contributions this year
+ 21 active days  ·  best week: 117
  top language: C
 ```
 
@@ -163,7 +163,7 @@ No third-party badge services — just code, data, and pixels.
 
 <br><br>
 
-Last updated: `2026-12-27 03:44 UTC`
+Last updated: `2026-12-28 04:08 UTC`
 
 </sub>
 
